@@ -8,6 +8,11 @@ disagree, trust this file and the code.
 
 _Last updated: 2026-07-28._
 
+> **⏸ PROJECT PAUSED (2026-12-01)** — the author has parked this project; it is
+> not currently relevant. The state below is still accurate as of 2026-07-28.
+> Don't start new work here unless the author explicitly asks; if they do,
+> remove this note in the first commit.
+
 ---
 
 ## What this is
@@ -77,9 +82,9 @@ Recent, load-bearing changes — all committed to `master`, verified in Chromium
 
 **Serve (from the repo root, NOT a subdir):**
 ```
-npx serve -l 5599 /home/user/fallensword-prototype
-# open http://localhost:5599/            (root URL — `serve` strips the query on /index.html)
-# open http://localhost:5599/?dev=1      exposes window.__fi and keeps the debug bar
+npx serve -l 8123 .                      # = .claude/launch.json config "fallen-immortal"
+# open http://localhost:8123/            (root URL — `serve` strips the query on /index.html)
+# open http://localhost:8123/?dev=1      exposes window.__fi and keeps the debug bar
 ```
 `?dev=1` dev hook: `window.__fi = { state, attack, currentTile, tryMove, renderAll }`.
 The debug spawn bar renders even without `?dev=1` (prototype build).
